@@ -1,0 +1,12 @@
+{
+  "FolderOrderSettings": [],
+  "ResourceOrderSettings": [
+    {"name":"sSlide","order":16,"path":"sounds/sSlide/sSlide.yy",},
+    {"name":"sS","order":1,"path":"sprites/sS/sS.yy",},
+    {"name":"sPap","order":2,"path":"sprites/sPap/sPap.yy",},
+    {"name":"sWin","order":18,"path":"sounds/sWin/sWin.yy",},
+    {"name":"oCardMan","order":1,"path":"objects/oCardMan/oCardMan.yy",},
+    {"name":"sLose","order":17,"path":"sounds/sLose/sLose.yy",},
+    {"name":"sCard","order":3,"path":"sprites/sCard/sCard.yy",},
+  ],
+}
